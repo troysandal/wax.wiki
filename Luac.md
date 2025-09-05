@@ -1,3 +1,6 @@
+# Status
+Luac has not yet been verified to work on 64 bit macOS.
+
 So you want to compile your Lua files to bytecode?
 ---
 
