@@ -15,7 +15,7 @@ Wax is a framework that lets you write iPhone apps in [Lua](http://www.lua.org/a
 [[FAQ]]
 
 Questions? 
-----------
+===
 * [Mailing List](http://groups.google.com/group/iphonewax)
 * [IRC: #wax](irc://chat.freenode.net/#wax) on http://freenode.net
 * [Feature Requests? Bugs?](http://github.com/troysandal/wax/issues) - Issue tracking and release planning.
